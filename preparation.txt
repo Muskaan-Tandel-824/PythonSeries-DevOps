@@ -1,2 +1,15 @@
 what is DevSecOps?
 DevOps combined development and operations to ship software faster. DevSecOps adds security into that pipeline from the start, instead of bolting it on at the end. The core idea: security is everyone's job — devs, ops, and security teams — not a gate one team owns at the very end.
+
+
+Shift-Left Security
+
+"Shift-left" means moving security checks earlier in the development lifecycle (left side of the timeline: plan → code → build → test → release → deploy → operate).
+
+Instead of security review happening right before production release, you do:
+
+Threat modeling during design
+Static code scanning while developers write code
+Dependency scanning at build time
+
+Why it matters (this is the part people skip): A bug found in production can cost 10-100x more to fix than one caught while coding, because of rework, redeployment, and potential breach damage. That's the actual justification — not "it's a good practice."
