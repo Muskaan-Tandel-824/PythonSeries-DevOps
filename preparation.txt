@@ -1,0 +1,2 @@
+what is DevSecOps?
+DevOps combined development and operations to ship software faster. DevSecOps adds security into that pipeline from the start, instead of bolting it on at the end. The core idea: security is everyone's job — devs, ops, and security teams — not a gate one team owns at the very end.
