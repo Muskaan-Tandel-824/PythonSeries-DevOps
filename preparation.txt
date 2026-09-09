@@ -13,3 +13,36 @@ Static code scanning while developers write code
 Dependency scanning at build time
 
 Why it matters (this is the part people skip): A bug found in production can cost 10-100x more to fix than one caught while coding, because of rework, redeployment, and potential breach damage. That's the actual justification — not "it's a good practice."
+
+3.SAST vs DAST
+
+Both are types of security testing, but they work at different stages and see different things.
+
+SAST (Static Application Security Testing)
+
+Analyzes source code / binaries without running the application
+Catches issues like SQL injection patterns, hardcoded secrets, insecure functions
+Runs early — during coding or build
+Tools: SonarQube, Checkmarx, Semgrep
+
+DAST (Dynamic Application Security Testing)
+
+Tests the running application from the outside, like an attacker would
+Catches issues like broken authentication, misconfigured servers, runtime injection flaws
+Runs later — in staging/test environments
+Tools: OWASP ZAP, Burp Suite
+
+4.IaC Security (Infrastructure as Code)
+
+You write infrastructure (servers, networks, cloud resources) as code — Terraform, CloudFormation, Ansible, etc. IaC security means scanning that code for misconfigurations before it's deployed.
+
+Common issues it catches:
+
+Open S3 buckets / public storage
+Overly permissive IAM roles
+Missing encryption
+Open security groups (e.g., SSH open to 0.0.0.0/0)
+
+Tools: Checkov, tfsec, Terrascan.
+
+The point to hit here: infrastructure misconfigurations are one of the most common causes of real-world cloud breaches — not zero-days, not clever exploits. Just someone leaving a bucket public. IaC scanning catches that before it's ever deployed.
