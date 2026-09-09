@@ -60,12 +60,21 @@ Orchestration security — Kubernetes RBAC, network policies, pod security stand
 
 all these are the cybersecurity concepts that describe the diff stages of potential cyberattack.
 
-Threat = threat is any entity, event or condition that capable of causing damage to information systems, networks, applications or digital assets.
+* Threat = threat is any entity, event or condition that capable of causing damage to information systems, networks, applications or digital assets.
 ex malware threat, network-based threat, insider threat
 
-Vulnerablity = it is an weakness in software , hardware, network infrastructure ,operating systems or security processes that allows unauthorizes actions when exposed to a threat.
+* Vulnerablity = it is an weakness in software , hardware, network infrastructure ,operating systems or security processes that allows unauthorizes actions when exposed to a threat.
 
-Risk = risk is the possiblity that a threat will successfully exploit a Vulnerablity and produce a negative impact on buisness operations, data or infrastructure.
+* Risk = risk is the possiblity that a threat will successfully exploit a Vulnerablity and produce a negative impact on buisness operations, data or infrastructure.
 
-exploit = an exploit is the code , technique, script, payload or attack method that takes advantage of Vulnerablityto perform unauthorized action.
+* exploit = an exploit is the code , technique, script, payload or attack method that takes advantage of Vulnerablityto perform unauthorized action.
 
+7.Security Gates
+
+Checkpoints in the CI/CD pipeline where a build must pass a security requirement before moving to the next stage. If it fails, the pipeline stops.
+
+Examples:
+
+No critical/high vulnerabilities in SAST scan → gate to proceed to build
+No exposed secrets in code → gate to proceed to deploy
+Container image passes vulnerability threshold → gate to push to registry
