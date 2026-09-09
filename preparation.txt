@@ -1,8 +1,8 @@
-what is DevSecOps?
+1.what is DevSecOps?
 DevOps combined development and operations to ship software faster. DevSecOps adds security into that pipeline from the start, instead of bolting it on at the end. The core idea: security is everyone's job — devs, ops, and security teams — not a gate one team owns at the very end.
 
 
-Shift-Left Security
+2.shift-Left Security
 
 "Shift-left" means moving security checks earlier in the development lifecycle (left side of the timeline: plan → code → build → test → release → deploy → operate).
 
@@ -46,3 +46,12 @@ Open security groups (e.g., SSH open to 0.0.0.0/0)
 Tools: Checkov, tfsec, Terrascan.
 
 The point to hit here: infrastructure misconfigurations are one of the most common causes of real-world cloud breaches — not zero-days, not clever exploits. Just someone leaving a bucket public. IaC scanning catches that before it's ever deployed.
+
+5.Container Security
+
+Covers security across the container lifecycle:
+
+Image security — scan container images for vulnerable packages/base images (Trivy, Grype, Clair)
+Build security — don't run containers as root, minimize image size/attack surface, no hardcoded secrets in images
+Runtime security — monitor running containers for abnormal behavior (Falco)
+Orchestration security — Kubernetes RBAC, network policies, pod security standards
