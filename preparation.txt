@@ -55,3 +55,17 @@ Image security — scan container images for vulnerable packages/base images (Tr
 Build security — don't run containers as root, minimize image size/attack surface, no hardcoded secrets in images
 Runtime security — monitor running containers for abnormal behavior (Falco)
 Orchestration security — Kubernetes RBAC, network policies, pod security standards
+
+6.Threat, Vulnerablity, risk, and exploit
+
+all these are the cybersecurity concepts that describe the diff stages of potential cyberattack.
+
+Threat = threat is any entity, event or condition that capable of causing damage to information systems, networks, applications or digital assets.
+ex malware threat, network-based threat, insider threat
+
+Vulnerablity = it is an weakness in software , hardware, network infrastructure ,operating systems or security processes that allows unauthorizes actions when exposed to a threat.
+
+Risk = risk is the possiblity that a threat will successfully exploit a Vulnerablity and produce a negative impact on buisness operations, data or infrastructure.
+
+exploit = an exploit is the code , technique, script, payload or attack method that takes advantage of Vulnerablityto perform unauthorized action.
+
