@@ -1,4 +1,4 @@
-#This script usefull for monitor disk 
+#This script usefull for monitor disk space.
 try:
 
  space = int(input("Enter disk space in GB's : "))
