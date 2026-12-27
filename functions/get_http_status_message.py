@@ -6,10 +6,6 @@ result = get_http_status_message(400)
 print(result)  
 
 
-
-
-
-
 # option2
 
 # messages={200:"Success",404:"Not Found",500:"Server Error"}
